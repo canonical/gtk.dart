@@ -29,3 +29,6 @@ coverage/
 .dart_tool/
 .packages
 build/
+
+# FVM
+.fvm/
