@@ -11,7 +11,7 @@ jobs:
   analyze:
     runs-on: ubuntu-26.04
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: subosito/flutter-action@v2
         with:
           flutter-version-file: .fvmrc
@@ -21,7 +21,7 @@ jobs:
   bundle:
     runs-on: ubuntu-26.04
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: subosito/flutter-action@v2
       with:
         flutter-version-file: .fvmrc
@@ -35,7 +35,7 @@ jobs:
   coverage:
     runs-on: ubuntu-26.04
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: subosito/flutter-action@v2
       with:
         flutter-version-file: .fvmrc
@@ -51,7 +51,7 @@ jobs:
   format:
     runs-on: ubuntu-26.04
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: subosito/flutter-action@v2
         with:
           flutter-version-file: .fvmrc
@@ -61,7 +61,7 @@ jobs:
   pub:
     runs-on: ubuntu-26.04
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: subosito/flutter-action@v2
         with:
           flutter-version-file: .fvmrc
@@ -71,7 +71,7 @@ jobs:
   snap:
     runs-on: ubuntu-26.04
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     # The Flutter snap only publishes a 'latest' channel, so this job tracks
     # the latest stable release on purpose (it cannot use the pinned .fvmrc).
     - run: sudo snap install --classic flutter
@@ -85,7 +85,7 @@ jobs:
   test:
     runs-on: ubuntu-26.04
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: subosito/flutter-action@v2
       with:
         flutter-version-file: .fvmrc
@@ -94,7 +94,7 @@ jobs:
   web:
     runs-on: ubuntu-26.04
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: subosito/flutter-action@v2
       with:
         flutter-version-file: .fvmrc
